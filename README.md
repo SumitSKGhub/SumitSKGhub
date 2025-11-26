@@ -2,11 +2,10 @@
 I'm Sumit Kamble
 
 About me:
-    - 🌱 I’m currently pursuing Master of Computer Applications
-    and I'm lookinh to build a career in Mobile Application Development
+    - 🌱 I’m a freelance Mobile Application Developer
 - 📫 How to reach me:
     1) email: sumitkamble2@outlook.com
-    2) linkedin: www.linkedin.com/in/sumit-kamble-236528310
+    2) linkedin: www.linkedin.com/in/sumitkambleofficial/
 
 
 
