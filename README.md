@@ -2,7 +2,7 @@
 I'm Sumit Kamble
 
 About me:
-    - 🌱 I’m a freelance Mobile Application Developer
+    - 🌱 I’m a Mobile Application Developer
 - 📫 How to reach me:
     1) email: sumitkamble2@outlook.com
     2) linkedin: www.linkedin.com/in/sumitkambleofficial/
